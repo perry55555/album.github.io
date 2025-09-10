@@ -4,7 +4,7 @@
 # 为 GitHub 用户 perry55555 和仓库 album 定制
 
 # 设置变量
-REPO_NAME="album"
+REPO_NAME="album.github.io"
 USERNAME="perry55555"
 
 echo "开始部署班级相册网站到 GitHub Pages..."

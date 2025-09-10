@@ -4,7 +4,7 @@
 
 ## 部署到 GitHub Pages
 
-此版本已针对您的GitHub账户(perry55555)和仓库(album)进行了优化。
+此版本已针对您的GitHub账户(perry55555)和仓库(album.github.io)进行了优化。
 
 ### 部署步骤
 
@@ -26,7 +26,7 @@
    - 启用GitHub Pages
 
 4. 部署完成后，您的网站将在几分钟内可以通过以下链接访问:
-   https://perry55555.github.io/album
+   https://perry55555.github.io/album.github.io
 
 ### 目录结构
 

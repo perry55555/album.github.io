@@ -48,7 +48,7 @@ git push -u origin main
 ### 6. 访问您的网站
 几分钟后，您的网站将可以通过以下地址访问：
 ```text
-https://您的用户名.github.io/您的仓库名/
+https://您的用户名.github.io/album.github.io/
 ```
 
 ## Netlify 部署步骤
